@@ -17,9 +17,10 @@ Name: SocialFinder
 
 Team: 
 
-Name
-email
-Github Username
+>Name
+>email
+>Github 
+>Username
 Slack name
 Adrian Trujillo
 atrujillo@csumb.edu 
