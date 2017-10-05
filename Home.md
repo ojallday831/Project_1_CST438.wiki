@@ -17,24 +17,12 @@ Name: SocialFinder
 
 Team: 
 
->
-Adrian Trujillo
-atrujillo@csumb.edu 
-ojallday831
-atrujillo
-Austin Thao
-athao@csumb.edu
-austinthao
-austinthao
-Samuel Sanchez
-sasanchez@csumb.edu
-SamuelSanchezA
-micsanchez
-Michael Sanchez
-micsanchez@csumb.edu
-micsanchez11
-sasanchez
->
+>Name | Email | Github Username | Slack username
+>Adrian Trujillo | atrujillo@csumb.edu | ojallday831 | atrujillo
+>Austin Thao | athao@csumb.edu | austinthao | austinthao
+>Samuel Sanchez | sasanchez@csumb.edu | SamuelSanchezA | sasanchez
+>Michael Sanchez | micsanchez@csumb.edu | micsanchez11 | micsanchez
+
 
 By the end of the project we will have produced a mobile Android application that will allow the user to view events, attend them, rate them and share their experiences with other users. They will also have the ability to login and out and view their history of ratings and what they have attended. Relevant data will be persisted within a database in order to offers users the most up to date events. 
 
