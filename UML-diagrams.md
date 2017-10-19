@@ -9,3 +9,11 @@ Two class diagrams
 
 
 Two sequence diagrams
+
+**Upload Event**
+
+![](https://c1.staticflickr.com/5/4447/37753889312_232bc541b1_b.jpg)
+
+**Add Comment**
+
+![](https://c1.staticflickr.com/5/4467/37736683856_f9103f32ea_b.jpg)
