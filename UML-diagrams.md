@@ -1,5 +1,6 @@
 Two use case diagrams
 ![](https://github.com/ojallday831/Project_1_CST438/blob/master/Create%20Event.jpg)
+![](https://github.com/ojallday831/Project_1_CST438/blob/master/Attending%20an%20event.jpg)
 Adrian Trujillo
 
 One overall activity diagram
